@@ -159,6 +159,99 @@ header p {
   cursor: not-allowed;
 }
 
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.next-btn {
+  padding: 0.9rem 1.75rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: var(--surface-2);
+  color: var(--green);
+  border: 2px solid rgba(61, 214, 140, 0.4);
+  border-radius: 999px;
+  transition: transform 0.15s, background 0.15s, opacity 0.15s;
+}
+
+.next-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: rgba(61, 214, 140, 0.1);
+}
+
+.next-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.round-label {
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.order-card {
+  margin-top: 0;
+}
+
+.order-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--surface-2);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+
+.order-item.current {
+  border-color: var(--accent);
+  background: rgba(245, 166, 35, 0.08);
+}
+
+.order-item.done {
+  opacity: 0.5;
+}
+
+.order-num {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--border);
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.order-item.current .order-num {
+  background: var(--accent);
+  color: #1a1200;
+}
+
+.order-names {
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
 .result-card {
   width: 100%;
   background: var(--surface);
